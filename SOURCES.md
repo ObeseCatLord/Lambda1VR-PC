@@ -14,6 +14,21 @@ current Linux handoff:
 | Sven/SevenKewp VR game code | <https://github.com/ObeseCatLord/SevenKewp> | `pc-openxr-lambda-parity` | `469eefa1` |
 | Bundled 32-bit OpenXR loader | <https://github.com/KhronosGroup/OpenXR-SDK> | checkout | `5d33a1f` |
 
+The Linux/SteamVR installer (`scripts/install-linux-steamvr.sh`, via `scripts/build-linux-steamvr.sh`) builds
+these branches by default (each can be overridden, see `--help`):
+
+| Component | Source | Branch |
+| --- | --- | --- |
+| Xash3D FWGS engine/OpenXR host | <https://github.com/ObeseCatLord/xash3d-fwgs> | `pc-openxr-lambda-parity` |
+| Menu with the VR settings pages (engine submodule `3rdparty/mainui`) | <https://github.com/marnovdm/mainui_cpp> | `steamvr-linux` |
+| Half-Life game code | <https://github.com/ObeseCatLord/hlsdk-portable> | `pc-openxr-lambda-parity` |
+| Blue Shift game code | <https://github.com/ObeseCatLord/hlsdk-portable> | `pc-openxr-bshift` |
+| Opposing Force game code | <https://github.com/ObeseCatLord/hlsdk-portable> | `pc-openxr-opfor` |
+| 32-bit OpenXR loader | <https://github.com/KhronosGroup/OpenXR-SDK> | tag `release-1.1.63` |
+
+Engine and game code must come from matching commits: the VR usercmd sidecar the engine sends to the game code is
+version 2 there (game code without the `VR_UsercmdSidecarVersion` export gets version 1).
+
 Behavioral references retained during the port:
 
 - <https://github.com/Team-Beef-Studios/Lambda1VR>
