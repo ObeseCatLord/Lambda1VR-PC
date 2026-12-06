@@ -4,6 +4,30 @@ This repository contains desktop packaging glue for the Linux/Windows OpenXR
 port. It intentionally does not redistribute Half-Life data or Lambda1VR's
 third-party model files.
 
+## Half-Life, Blue Shift and Opposing Force on Linux with SteamVR
+
+A one-command installer builds the engine and game code natively for Linux (32-bit, no Proton) and sets up the
+three games for SteamVR as the OpenXR runtime. It was used to play all three games through on a PlayStation VR2
+(Sense controllers) with SteamVR 2.18 on Arch Linux; other SteamVR headsets should work but are untested.
+
+```sh
+git clone https://github.com/ObeseCatLord/Lambda1VR-PC.git
+cd Lambda1VR-PC
+./scripts/install-linux-steamvr.sh
+```
+
+You need x86_64 Linux, Steam with SteamVR, a headset, **Half-Life on Steam** (Blue Shift and Opposing Force are
+picked up when installed) and the 32-bit build dependencies. The installer builds the engine and game-code
+branches listed in [`SOURCES.md`](SOURCES.md), copies your Steam game data into `~/Games/lambda1vr-pc` (Steam's
+copy is not changed), installs the Lambda1VR models with `scripts/install-lambda-assets.sh` and a few model fixes,
+optionally an HD texture mix, and adds Steam library entries for each game. Re-run it to update; settings and
+saves are kept.
+
+**Dependencies, controls, settings, HD textures and troubleshooting:
+[`docs/linux-steamvr.md`](docs/linux-steamvr.md).**
+
+The sections below are the Sven Co-op and smoke-test tools; the Linux SteamVR installer does not use them.
+
 The corresponding public engine and game-code forks, exact branches, retained
 Team Beef behavioral references, and license boundaries are listed in
 [`SOURCES.md`](SOURCES.md). The port keeps Xash as the desktop OpenXR owner and
