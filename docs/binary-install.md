@@ -5,10 +5,10 @@ Use an x86-64 PC running Windows or Linux. Both archives provide 32-bit game bin
 ## Linux
 
 1. Extract the Linux archive. The extracted folder contains the installer and compiled `out` directory.
-2. Run `./scripts/install-linux-steamvr.sh --no-build --work "$PWD"` from that folder. The installer locates your Steam game, copies the data into a separate game folder, and installs the launcher. Pass `--half-life /path/to/Half-Life` if Steam data is in a custom location.
+2. Run `./scripts/install-linux-steamvr.sh --no-build --skip-deps --work "$PWD"` from that folder. The installer locates your Steam game, copies the data into a separate game folder, and installs the launcher. Pass `--half-life /path/to/Half-Life` if Steam data is in a custom location.
 3. Start SteamVR with the headset on, then open **Half-Life VR** in Steam or run `lambda1vr-pc`.
 
-The [Linux player guide](linux-steamvr.md) covers configuration, optional assets, and building from source. This build needs working 32-bit OpenGL/GLX and the 32-bit libraries used by Xash3D.
+The [Linux player guide](linux-steamvr.md) covers configuration, optional assets, and building from source. Install Bash, rsync, curl, unzip, and the runtime libraries listed in the Linux guide. This build needs working 32-bit OpenGL/GLX and the 32-bit libraries used by Xash3D.
 
 ## Windows
 
