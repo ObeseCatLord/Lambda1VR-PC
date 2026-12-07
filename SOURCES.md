@@ -1,5 +1,16 @@
 # Source repositories
 
+## v1.1.0 binary builds
+
+Both platform archives use the following matched source revisions. The engine tree records its submodule revisions. The OpenXR loader uses Khronos OpenXR SDK 1.1.63.
+
+- [Engine and OpenXR renderer at `47739dba`](https://github.com/ObeseCatLord/xash3d-fwgs/tree/47739dba4b4c4ff7e68d689042221280693b4cee)
+- [Half-Life game code at `fb5ed0ca`](https://github.com/ObeseCatLord/hlsdk-portable/tree/fb5ed0ca40796571cd4943bfb4380e7ee3e8c998)
+- [Blue Shift game code at `64b1f3f2`](https://github.com/ObeseCatLord/hlsdk-portable/tree/64b1f3f274c1bb173d256e02765bfb3f7c8dd79c)
+- [Opposing Force game code at `e0e86611`](https://github.com/ObeseCatLord/hlsdk-portable/tree/e0e86611a13251fe7caed0bf3fb7b8282779e6ee)
+- [OpenXR loader](https://github.com/KhronosGroup/OpenXR-SDK/tree/release-1.1.63)
+- [SDL2 for Windows](https://github.com/libsdl-org/SDL/tree/release-2.32.10)
+
 The desktop port is maintained as small, reviewable forks rather than a new
 engine/gameplay rewrite. These public branches are the source inputs for the
 current Linux handoff:

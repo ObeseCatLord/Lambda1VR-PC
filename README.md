@@ -2,6 +2,11 @@
 
 This is a VR port of Half Life, based on Team Beef's Lambda1VR
 
+## Downloads and installation
+
+[Download the Windows or Linux build](https://github.com/ObeseCatLord/Lambda1VR-PC/releases/latest).
+See the [binary installation guide](docs/binary-install.md) for both platforms and the [source revisions](SOURCES.md) for the components of the release.
+
 ## Half-Life, Blue Shift and Opposing Force on Linux with SteamVR
 
 A one-command installer builds the engine and game code natively for Linux (32-bit, no Proton) and sets up the
