@@ -1,8 +1,6 @@
-# Lambda1VR PC packaging tools
+# Lambda1VR PC 
 
-This repository contains desktop packaging glue for the Linux/Windows OpenXR
-port. It intentionally does not redistribute Half-Life data or Lambda1VR's
-third-party model files.
+This is a VR port of Half Life, based on Team Beef's Lambda1VR
 
 ## Half-Life, Blue Shift and Opposing Force on Linux with SteamVR
 
