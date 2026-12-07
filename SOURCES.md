@@ -5,9 +5,9 @@
 Both platform archives use the following matched source revisions. The engine tree records its submodule revisions. The OpenXR loader uses Khronos OpenXR SDK 1.1.63.
 
 - [Engine and OpenXR renderer at `47739dba`](https://github.com/ObeseCatLord/xash3d-fwgs/tree/47739dba4b4c4ff7e68d689042221280693b4cee)
-- [Half-Life game code at `fb5ed0ca`](https://github.com/ObeseCatLord/hlsdk-portable/tree/fb5ed0ca40796571cd4943bfb4380e7ee3e8c998)
-- [Blue Shift game code at `64b1f3f2`](https://github.com/ObeseCatLord/hlsdk-portable/tree/64b1f3f274c1bb173d256e02765bfb3f7c8dd79c)
-- [Opposing Force game code at `e0e86611`](https://github.com/ObeseCatLord/hlsdk-portable/tree/e0e86611a13251fe7caed0bf3fb7b8282779e6ee)
+- [Half-Life game code at `21c9ce1f`](https://github.com/ObeseCatLord/hlsdk-portable/tree/21c9ce1fc3814831497b8c4d9f8784616966d6f5)
+- [Blue Shift game code at `abb6d987`](https://github.com/ObeseCatLord/hlsdk-portable/tree/abb6d987c3f6d1989b7757184cd5bb9b88a74c4a)
+- [Opposing Force game code at `d9873c92`](https://github.com/ObeseCatLord/hlsdk-portable/tree/d9873c9230237457cb8291b0e327f89cba96302c)
 - [OpenXR loader](https://github.com/KhronosGroup/OpenXR-SDK/tree/release-1.1.63)
 - [SDL2 for Windows](https://github.com/libsdl-org/SDL/tree/release-2.32.10)
 
