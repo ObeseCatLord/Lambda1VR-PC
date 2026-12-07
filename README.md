@@ -10,6 +10,10 @@ A one-command installer builds the engine and game code natively for Linux (32-b
 three games for SteamVR as the OpenXR runtime. It was used to play all three games through on a PlayStation VR2
 (Sense controllers) with SteamVR 2.18 on Arch Linux; other SteamVR headsets should work but are untested.
 
+![Half-Life’s Surface Tension chapter in the Lambda1VR-PC desktop mirror](docs/images/half-life-surface-tension-openxr.png)
+
+*Surface Tension (`c2a5c`) captured in the desktop mirror while the game submitted stereo frames to a simulated Monado OpenXR headset.*
+
 ```sh
 git clone https://github.com/ObeseCatLord/Lambda1VR-PC.git
 cd Lambda1VR-PC

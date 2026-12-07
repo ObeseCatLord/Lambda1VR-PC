@@ -29,6 +29,9 @@ these branches by default (each can be overridden, see `--help`):
 Engine and game code must come from matching commits: the VR usercmd sidecar the engine sends to the game code is
 version 2 there (game code without the `VR_UsercmdSidecarVersion` export gets version 1).
 
+The desktop engine adapts Team Beef’s shared-stick weapon selection filter and OpenXR view validation.
+[Team Beef change](https://github.com/Team-Beef-Studios/Lambda1VR/commit/99a0d62ebb051151929c9655a2fdab3977ee8a33) · [Desktop port](https://github.com/ObeseCatLord/xash3d-fwgs/commit/e36f9e03037efdf813cc37e6289c6a7e25e66fae)
+
 Behavioral references retained during the port:
 
 - <https://github.com/Team-Beef-Studios/Lambda1VR>
