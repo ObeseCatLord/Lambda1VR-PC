@@ -174,6 +174,31 @@ Right-handed defaults. PlayStation VR2 Sense button names first, Oculus Touch / 
 
 The keyboard and mouse still work on the desktop window; the `` ` `` key opens the console (shown in the headset).
 
+### VR keyboard
+
+Squeeze the off-hand grip and click its stick to open or close the keyboard.
+Select the text field first when using a menu. During gameplay the shortcut opens chat.
+Point with the weapon hand and pull its trigger to press a key. Enter submits chat.
+
+The in-game keyboard is the default. Add one of these environment variables to
+your launch command or Steam launch options to select a system keyboard:
+
+| Setting | Behavior |
+|---|---|
+| `LAMBDA1VR_KEYBOARD=wayvr` | On Linux, uses `wayvrctl` to toggle the WayVR keyboard. It types into the application last selected inside WayVR. |
+| `LAMBDA1VR_KEYBOARD=steamvr` | Requests the SteamVR keyboard and inserts accepted text into the active field. Menu input is masked. Requires a build with the OpenVR SDK headers and an OpenVR library matching the engine's architecture. Use `LAMBDA1VR_OPENVR_LIBRARY` to select the library by path. |
+
+The in-game keyboard opens when the chosen provider cannot start.
+See [WayVR’s keyboard documentation](https://github.com/wayvr-org/wayvr/blob/main/README.md#the-keyboard)
+and [Valve’s OpenVR API](https://github.com/ValveSoftware/openvr/blob/master/headers/openvr_capi.h).
+
+### Steam Frame controllers
+
+When the runtime advertises Valve's native controller profile, the left D-pad
+Down and Right replace X and Y, the right A and B retain their usual actions,
+and either View or Menu opens the menu. Hold the off-hand bumper to talk on
+servers with voice enabled. See [Valve’s Steam Frame input documentation](https://partner.steamgames.com/doc/steamhardware/steamframe/input).
+
 ## Settings
 
 **Options → VR in the game menu** has almost all of them, on four pages: *Comfort and movement*, *Weapons*,
